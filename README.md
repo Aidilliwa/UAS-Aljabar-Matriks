@@ -28,3 +28,6 @@ hasil1 = aidil077.perkalian_matriks_3x3(A, B)
 hasil2 = aidil077.transpose_matriks(A)
 hasil3 = aidil077.invers_matriks_3x3(A)
 ```
+
+## Video Penjelasan
+
