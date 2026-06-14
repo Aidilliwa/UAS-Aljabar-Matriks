@@ -31,3 +31,4 @@ hasil3 = aidil077.invers_matriks_3x3(A)
 
 ## Video Penjelasan
 
+https://drive.google.com/file/d/1GDXzs4yfy4J-TnwtzBG2Bls4xKHNcq7L/view?usp=drive_link
